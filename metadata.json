@@ -1,0 +1,6 @@
+{
+  "name": "AI FAQ Chatbot using NLP",
+  "description": "An interactive glassmorphism FAQ Chatbot using Natural Language Processing (NLP), TF-IDF vectorization, and Cosine Similarity, featuring a dual-engine architecture (Local Python/JS NLP vs Gemini API) and full voice capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,307 @@
+[
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence (AI) is the simulation of human intelligence by machines, especially computer systems, enabling them to learn, reason, and self-correct."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What are the main types of AI?",
+    "answer": "AI is generally categorized into Narrow AI (weak AI, designed for specific tasks like chess or speech recognition) and General AI (strong AI, possessing human-like cognitive abilities)."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is the Turing Test?",
+    "answer": "The Turing Test, proposed by Alan Turing, is a test of a machine's ability to exhibit intelligent behavior equivalent to, or indistinguishable from, that of a human."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is a subset of Machine Learning based on artificial neural networks with multiple layers (hence 'deep') that model complex data patterns."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is Natural Language Processing?",
+    "answer": "Natural Language Processing (NLP) is a branch of AI that enables computers to understand, interpret, and generate human language in a useful way."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is Computer Vision?",
+    "answer": "Computer Vision is a field of AI that trains computers to interpret and understand the visual world, such as digital images and videos."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is an Artificial Neural Network?",
+    "answer": "An Artificial Neural Network (ANN) is a computational model inspired by the structure and function of biological neural networks in the human brain."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is Reinforcement Learning?",
+    "answer": "Reinforcement Learning is an area of machine learning where an agent learns to make decisions by performing actions and receiving rewards or penalties."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is Generative AI?",
+    "answer": "Generative AI is a category of AI models that can generate new content, such as text, images, music, or code, based on the patterns they learned from training data."
+  },
+  {
+    "category": "Artificial Intelligence",
+    "question": "What is the difference between Strong AI and Weak AI?",
+    "answer": "Weak AI is trained and focused on a single specialized task (like Siri or Alexa), whereas Strong AI is hypothetical and possesses full, generalized human cognitive capabilities."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a subset of Artificial Intelligence that focuses on building systems that can learn from data, identify patterns, and make decisions with minimal human intervention."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is Supervised Learning?",
+    "answer": "Supervised Learning is a type of machine learning where the model is trained on labeled data, meaning each training example is paired with its correct output label."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is Unsupervised Learning?",
+    "answer": "Unsupervised Learning is a type of machine learning where the model is given unlabeled data and must find hidden structures, patterns, or groupings on its own."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is Overfitting in Machine Learning?",
+    "answer": "Overfitting occurs when a model learns the training data too well, including its noise and outliers, causing it to perform poorly on unseen, new test data."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "How is Underfitting solved?",
+    "answer": "Underfitting can be solved by increasing model complexity, training for more epochs, adding more features, or reducing regularization constraints."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is a Decision Tree?",
+    "answer": "A Decision Tree is a flowchart-like tree structure used for classification and regression, where an internal node represents a feature, a branch represents a decision rule, and a leaf node represents an outcome."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is a Random Forest?",
+    "answer": "Random Forest is an ensemble learning method that constructs a multitude of decision trees during training and outputs the class that is the mode/average of individual trees."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is Logistic Regression?",
+    "answer": "Logistic Regression is a supervised learning classification algorithm used to predict the probability of a target variable belonging to a specific class (usually binary, like 0 or 1)."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is clustering in Machine Learning?",
+    "answer": "Clustering is an unsupervised learning task of grouping a set of objects such that objects in the same group (called a cluster) are more similar to each other than to those in other groups."
+  },
+  {
+    "category": "Machine Learning",
+    "question": "What is the role of training data and testing data?",
+    "answer": "Training data is used to fit and build the machine learning model, while testing data is used to evaluate the model's accuracy, performance, and generalizability on unseen data."
+  },
+  {
+    "category": "Python",
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted, general-purpose, and object-oriented programming language known for its simple syntax, readability, and vast library ecosystem."
+  },
+  {
+    "category": "Python",
+    "question": "Why is Python preferred for AI and ML?",
+    "answer": "Python is preferred because of its clean readability, extensive pre-built library ecosystem (like NumPy, Pandas, Scikit-learn, TensorFlow), active community, and easy integration."
+  },
+  {
+    "category": "Python",
+    "question": "What are Python PEP 8 guidelines?",
+    "answer": "PEP 8 is Python's official style guide, offering rules and recommendations for writing clean, consistent, and highly readable Python code (such as using 4 spaces per indentation level)."
+  },
+  {
+    "category": "Python",
+    "question": "What is list comprehension in Python?",
+    "answer": "List comprehension is a concise and elegant way to create lists in Python, combining loops and conditions inside brackets, e.g., [x**2 for x in range(10) if x % 2 == 0]."
+  },
+  {
+    "category": "Python",
+    "question": "What is the difference between a list and a tuple?",
+    "answer": "Lists are mutable (can be changed after creation, declared with square brackets []), whereas tuples are immutable (cannot be changed after creation, declared with parentheses ())."
+  },
+  {
+    "category": "Python",
+    "question": "What are decorators in Python?",
+    "answer": "Decorators are a powerful Python feature that allows you to modify or extend the behavior of a function or method dynamically without permanently changing its code."
+  },
+  {
+    "category": "Python",
+    "question": "How is memory managed in Python?",
+    "answer": "Memory in Python is managed automatically through a private heap space, using reference counting and a built-in garbage collector to recycle unused memory blocks."
+  },
+  {
+    "category": "Python",
+    "question": "What are generators in Python?",
+    "answer": "Generators are special functions that return an iterator using the 'yield' keyword, producing values one-at-a-time on the fly rather than storing the entire list in memory."
+  },
+  {
+    "category": "Python",
+    "question": "What is the difference between a deep copy and a shallow copy?",
+    "answer": "A shallow copy creates a new object but references the original nested objects, whereas a deep copy recursively creates fully independent copies of the object and all its nested children."
+  },
+  {
+    "category": "Python",
+    "question": "What is a virtual environment in Python?",
+    "answer": "A virtual environment is a self-contained directory tree that isolates specific Python installations and package dependencies, preventing conflicts between different projects."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is Data Science?",
+    "answer": "Data Science is an interdisciplinary field that uses scientific methods, processes, algorithms, and systems to extract actionable knowledge and insights from structured and unstructured data."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is the difference between Data Science and Data Analytics?",
+    "answer": "Data Science is broader, focusing on discovering new questions, building predictive models, and algorithms. Data Analytics focuses on analyzing historical data to answer specific questions."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is Exploratory Data Analysis (EDA)?",
+    "answer": "Exploratory Data Analysis (EDA) is the process of analyzing datasets to summarize their main characteristics, identify outliers, spot patterns, and formulate hypotheses, often using visual charts."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is a Confusion Matrix?",
+    "answer": "A Confusion Matrix is a table used to describe the performance of a classification model, displaying True Positives, True Negatives, False Positives, and False Negatives."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is the difference between covariance and correlation?",
+    "answer": "Covariance indicates the direction of the linear relationship between two variables. Correlation measures both the strength and direction of the linear relationship on a scale from -1 to 1."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is data normalization?",
+    "answer": "Data normalization is a preprocessing technique that scales numerical features to a uniform range, usually 0 to 1, to prevent features with larger scales from dominating algorithms."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is feature selection?",
+    "answer": "Feature selection is the process of selecting a subset of relevant features for model construction, improving training speed, reducing overfitting, and enhancing model interpretability."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is A/B testing?",
+    "answer": "A/B testing is a randomized experimentation process where two versions of a variable (A and B) are shown to different user segments to determine which one performs better based on statistical metrics."
+  },
+  {
+    "category": "Data Science",
+    "question": "What are outliers and how are they handled?",
+    "answer": "Outliers are extreme values that deviate significantly from other observations in a dataset. They can be handled by deletion, capping (winsorization), transformation, or using robust algorithms."
+  },
+  {
+    "category": "Data Science",
+    "question": "What is the Central Limit Theorem?",
+    "answer": "The Central Limit Theorem states that as the sample size increases, the sampling distribution of the sample mean approaches a normal distribution, regardless of the population's original distribution."
+  },
+  {
+    "category": "College Admission",
+    "question": "How do I apply for college admission?",
+    "answer": "You can apply online through our official admission portal. Simply register an account, fill out the application form, upload your transcripts, and submit the application package."
+  },
+  {
+    "category": "College Admission",
+    "question": "What is the deadline for application submission?",
+    "answer": "The deadline for regular admission is March 31st for the Fall semester, and October 31st for the Spring semester. Early action applications are due by November 15th."
+  },
+  {
+    "category": "College Admission",
+    "question": "What documents are required for admission?",
+    "answer": "Required documents include high school or previous college academic transcripts, standardized test scores (SAT/ACT or GRE/GMAT, if applicable), letters of recommendation, and a personal statement."
+  },
+  {
+    "category": "College Admission",
+    "question": "Is there an application fee?",
+    "answer": "Yes, there is a non-refundable application fee of $50 for domestic applicants and $75 for international applicants, which can be paid securely online. Fee waivers are available for eligible students."
+  },
+  {
+    "category": "College Admission",
+    "question": "Can I apply for financial aid or scholarships?",
+    "answer": "Absolutely! Students can apply for merit-based scholarships during admission. To apply for financial aid, fill out the FAFSA or college aid forms by the priority deadline of February 15th."
+  },
+  {
+    "category": "College Admission",
+    "question": "What is the minimum GPA required for admission?",
+    "answer": "While admission is holistic, a minimum cumulative GPA of 3.0 on a 4.0 scale is highly competitive. Some highly specialized engineering and sciences programs may require a GPA of 3.2 or above."
+  },
+  {
+    "category": "College Admission",
+    "question": "Do you accept transfer students?",
+    "answer": "Yes, we accept transfer students from accredited community colleges and universities. Transfer students must submit official course transcripts for credit evaluation."
+  },
+  {
+    "category": "College Admission",
+    "question": "How do I submit my standardized test scores?",
+    "answer": "Test scores must be sent directly from the testing agency (e.g., College Board for SAT, ACT Inc for ACT) using our university's specific institution code."
+  },
+  {
+    "category": "College Admission",
+    "question": "Can international students apply?",
+    "answer": "Yes, international students are welcome to apply! They must submit English proficiency scores (TOEFL, IELTS, or Duolingo) alongside translated academic records and financial certification."
+  },
+  {
+    "category": "College Admission",
+    "question": "How long does it take to get an admission decision?",
+    "answer": "Admission decisions are typically released 4 to 6 weeks after the application deadline, once the admissions committee has reviewed all materials."
+  },
+  {
+    "category": "University FAQs",
+    "question": "What is the student-to-faculty ratio?",
+    "answer": "Our university boasts an excellent student-to-faculty ratio of 15:1, ensuring students receive personalized attention, active mentorship, and support in smaller class environments."
+  },
+  {
+    "category": "University FAQs",
+    "question": "Where is the university campus located?",
+    "answer": "The main campus is located in a vibrant tech hub city, covering over 150 acres of beautiful green campus space equipped with modern academic blocks, libraries, and hostels."
+  },
+  {
+    "category": "University FAQs",
+    "question": "Does the university offer on-campus housing?",
+    "answer": "Yes, on-campus housing is available! We offer modern dormitories, student apartments, and shared suites with complete amenities, high-speed internet, and dining halls."
+  },
+  {
+    "category": "University FAQs",
+    "question": "What extracurricular activities are available?",
+    "answer": "Students can choose from over 100 student-run clubs, including tech societies, cultural groups, sports teams, environmental organizations, and debate clubs."
+  },
+  {
+    "category": "University FAQs",
+    "question": "Is there a career placement cell?",
+    "answer": "Yes! Our active Career Placement and Development Cell organizes resume workshops, mock interviews, and annual campus placement drives hosting top Fortune 500 companies."
+  },
+  {
+    "category": "University FAQs",
+    "question": "What are the university library's operating hours?",
+    "answer": "The central library is open Monday through Friday from 8:00 AM to midnight, and on weekends from 10:00 AM to 10:00 PM. During exam weeks, the library operates 24/7."
+  },
+  {
+    "category": "University FAQs",
+    "question": "Are there facilities for medical emergencies on campus?",
+    "answer": "Yes, the University Student Health Center is staffed by certified medical professionals, providing 24/7 basic medical aid, emergency services, and counseling support."
+  },
+  {
+    "category": "University FAQs",
+    "question": "Can students work part-time on campus?",
+    "answer": "Yes, eligible students can find part-time job opportunities on campus through the Federal Work-Study program or direct university openings in libraries, labs, and administrative offices."
+  },
+  {
+    "category": "University FAQs",
+    "question": "What sports facilities are available?",
+    "answer": "The campus features a world-class indoor sports complex, an Olympic-sized swimming pool, athletic running tracks, and multiple soccer, basketball, and tennis courts."
+  },
+  {
+    "category": "University FAQs",
+    "question": "How do I contact the student helpline or support desk?",
+    "answer": "The main student support desk can be reached via email at support@university.edu or through the student helpline telephone number available on the student portal."
+  },
+  {
+    "category": "University FAQs",
+    "question": "What is the academic calendar structure?",
+    "answer": "The university operates on a semester system: the Fall semester runs from late August to mid-December, and the Spring semester runs from mid-January to mid-May."
+  }
+]
